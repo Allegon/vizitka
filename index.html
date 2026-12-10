@@ -212,6 +212,45 @@
     opacity: 0;
     animation: reveal .9s var(--ease-out) 1s forwards;
   }
+  .partners {
+    margin-top: clamp(1.75rem,4vh,2.75rem);
+    opacity: 0;
+    animation: reveal .9s var(--ease-out) 1.15s forwards;
+  }
+  .partners__label {
+    display: flex; align-items: center; gap: .7rem;
+    margin: 0 0 .9rem;
+    font-family: var(--font-mono);
+    font-size: var(--type-micro);
+    letter-spacing: .18em;
+    text-transform: uppercase;
+    color: var(--bone-dim);
+  }
+  .partners__label::before {
+    content: ""; width: 6px; height: 6px; border-radius: 50%;
+    background: var(--signal);
+    box-shadow: 0 0 10px var(--signal);
+  }
+  .partners__list {
+    list-style: none; margin: 0; padding: 0;
+    display: flex; flex-wrap: wrap; gap: .75rem;
+  }
+  .partners__list li { display: flex; }
+  .partners__list img {
+    display: block;
+    height: 52px; width: auto;
+    border-radius: 9px;
+    box-shadow: 0 0 0 1px rgba(237,231,217,.08), 0 10px 30px -12px rgba(0,0,0,.8);
+    transition: transform .3s var(--ease-out), box-shadow .3s var(--ease-out);
+  }
+  .partners__list img:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 0 1px var(--signal), 0 14px 34px -12px rgba(32,151,208,.45);
+  }
+  @media (max-width: 480px) {
+    .partners__list { gap: .5rem; }
+    .partners__list img { height: 40px; border-radius: 7px; }
+  }
   .hero__footer {
     position: relative; z-index: 2;
     display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem;
@@ -807,6 +846,15 @@
           Reference
           <span class="ghost__count">05</span>
         </a>
+      </div>
+
+      <div class="partners">
+        <p class="partners__label">HAVIT · oficiální partner</p>
+        <ul class="partners__list">
+          <li><img src="havit/partners/claude.png" width="304" height="96" alt="Claude Partner Network — Select Services Partner (Anthropic)"></li>
+          <li><img src="havit/partners/openai.png" width="204" height="96" alt="OpenAI Select Partner"></li>
+          <li><img src="havit/partners/microsoft.png" width="270" height="96" alt="Microsoft Solutions Partner"></li>
+        </ul>
       </div>
     </div>
 
