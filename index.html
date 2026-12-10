@@ -248,8 +248,12 @@
     box-shadow: 0 0 0 1px var(--signal), 0 14px 34px -12px rgba(32,151,208,.45);
   }
   @media (max-width: 480px) {
-    .partners__list { gap: .5rem; }
-    .partners__list img { height: 40px; border-radius: 7px; }
+    .partners__list {
+      display: grid; gap: .4rem;
+      grid-template-columns: 304fr 204fr 270fr;
+      max-width: 400px;
+    }
+    .partners__list img { width: 100%; height: auto; border-radius: 6px; }
   }
   .hero__footer {
     position: relative; z-index: 2;
